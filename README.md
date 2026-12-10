@@ -7,4 +7,4 @@ Group leads:
 
 
 ### Upcoming Meetings & Topics 
-- Next meeting: December, 2026
+- Next meeting: December 10, 2026 (Data Linkage Game)
