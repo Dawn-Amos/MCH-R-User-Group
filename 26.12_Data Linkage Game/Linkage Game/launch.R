@@ -14,7 +14,8 @@
 #
 # ---- Don't have the game on this computer yet? ------------------------------
 # The game is shared in the MCH R User Group repository on GitHub, in the
-# "26.12_Data Linkage Game" folder. No GitHub account is needed. First time only:
+# "26.12_Data Linkage Game/Linkage Game" folder. No GitHub account is needed.
+# First time only:
 #
 #   install.packages(c("knitr", "rmarkdown", "httpuv"))
 #
