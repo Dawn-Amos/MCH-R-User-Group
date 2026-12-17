@@ -1,5 +1,7 @@
 *.py linguist-vendored
 *.js linguist-vendored
-*.html linguist-vendored
 *.css linguist-vendored
+*.scss linguist-vendored
+*.lua linguist-vendored
+*.html linguist-vendored
 *.ipynb linguist-vendored
