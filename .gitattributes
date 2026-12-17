@@ -1,1 +1,5 @@
-26.12_Data?Linkage?Game/** linguist-vendored
+*.py linguist-vendored
+*.js linguist-vendored
+*.html linguist-vendored
+*.css linguist-vendored
+*.ipynb linguist-vendored
