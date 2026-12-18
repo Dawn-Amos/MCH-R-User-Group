@@ -5,3 +5,5 @@
 *.lua linguist-vendored
 *.html linguist-vendored
 *.ipynb linguist-vendored
+*.mjs linguist-vendored
+*.sh linguist-vendored
